@@ -1,0 +1,25 @@
+body, h1, ul {
+    margin: 0px;
+}
+
+
+.site-header {
+    background-color: rgb(188, 225, 225);
+}
+
+.main {
+    background-color: azure;
+    max-width: 600px;
+    margin:auto;
+}
+
+
+.site-footer {
+    background-color: rgb(101, 159, 159);
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 300px:
+    height: auto;
+}
